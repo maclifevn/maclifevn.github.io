@@ -3,6 +3,17 @@
     <channel>
         <title>MFinder</title>
         <item>
+            <title>2.2.178</title>
+            <pubDate>Wed, 02 Dec 2026 07:41:26 +0700</pubDate>
+            <link>https://maclifevn.github.io/MFinder/</link>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>353</sparkle:version>
+            <sparkle:shortVersionString>2.2.178</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink sparkle:edSignature="XCNbmOHZl1FY9c4BQgVYok2t2tqIXrwwoXasrJ59nUKWcHiMj82T2LJUxncXR9EcOo+XPZ+Efwr2sdIEUDRSDQ==" sparkle:length="900">https://maclifevn.github.io/MFinder/updates/MFinder-2.2.178.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/maclifevn/MFinder-Releases/releases/download/v2.2.178/MFinder-2.2.178.zip" length="63833381" type="application/octet-stream" sparkle:edSignature="3wWlmuf7LzKF1O3YSK7zJEHxF47ydykqP4lvIU42n63ErA8MySEwUlhMc1tl8R6HcWkZJgNfVczfVdqhe2M6Cg=="/>
+        </item>
+        <item>
             <title>2.2.177</title>
             <pubDate>Mon, 30 Nov 2026 23:12:22 +0700</pubDate>
             <link>https://maclifevn.github.io/MFinder/</link>
@@ -46,20 +57,9 @@
             <sparkle:releaseNotesLink sparkle:edSignature="83nIFCRXCb0fKI9qq35eeY982m8MNJBSaYghj7nFfyc33n9j7gMtqjVxk64tYme1fKAXR/5X/G3tfSTi1UiIBA==" sparkle:length="598">https://maclifevn.github.io/MFinder/updates/MFinder-2.2.174.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/maclifevn/MFinder-Releases/releases/download/v2.2.174/MFinder-2.2.174.zip" length="63051333" type="application/octet-stream" sparkle:edSignature="iIoLiHdl5whVdbU4w1Y4y726UlyceYGkoBBgN2IPWnS/Y1o+yAH3TPxalIgjpoDahV1OzkmMmrYmYT62PALbAg=="/>
         </item>
-        <item>
-            <title>2.2.173</title>
-            <pubDate>Tue, 24 Nov 2026 10:37:08 +0700</pubDate>
-            <link>https://maclifevn.github.io/MFinder/</link>
-            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
-            <sparkle:version>348</sparkle:version>
-            <sparkle:shortVersionString>2.2.173</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="+0/H9ytWTIBc3aE1IpIoeyCIv9gF388aD7Fp+ACUvdapXs76Aaj9T4ef6V5Xl6fIHRzGxuoGK2r9TRdPmpK5DQ==" sparkle:length="3812">https://maclifevn.github.io/MFinder/updates/MFinder-2.2.173.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/maclifevn/MFinder-Releases/releases/download/v2.2.173/MFinder-2.2.173.zip" length="63038438" type="application/octet-stream" sparkle:edSignature="egOT65g2Peu22NjfbL8W97XKNUNXeF2jKRjPA21efVZsyjQUkDKzI1jR+mOUIXzMGOCQ0Py+EexyORJC49zgAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: EW9oZWg1B0uVGcoUQO+10pXzxydSiRRGFcDrnuoC+356ZpQ9rXksF4Efvy/I5Tu7lBGwq6KbS+ZeJXvztDDFAw==
-length: 5312
+edSignature: +3n74WRL0qmbDXU30JL2CRgvUgULETPzx19Ns0hPuE7+TMzlkKKbiswQZe4QWdFtMG2r7zZUbe0injTbMWr4Bg==
+length: 5311
 -->
