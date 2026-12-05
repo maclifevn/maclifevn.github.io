@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MChat</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Sat, 05 Dec 2026 07:25:19 +0700</pubDate>
+            <link>https://maclifevn.github.io/MChat/</link>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink sparkle:edSignature="4SjQcGGdq6kAUSnL/pyXn5+H1IxCeB6pUxXkOLPiU+rMLhwWqOwwgWx9xj3Ml17fAe/k4Qdb2eGnFF/aYwi8BQ==" sparkle:length="1831">https://maclifevn.github.io/MChat/updates/MChat-1.1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/maclifevn/MChat-Releases/releases/download/v1.1/MChat-1.1.zip" length="8848335" type="application/octet-stream" sparkle:edSignature="C/rDeFTuKmLoz27g8s8V33ll89bMADMepVCtIk9aTogp1ASAP/7alOBwBEa3DOuScL/8gvcuHBtXTA7p4JY5BA=="/>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: aVVE/uzBZLEZs+oAntpr4YX5KBOBpnYpc6rPz9IfIqmOHquIjwkljW1kLqOw+oJ1kgX51iKhj6v9HxOKuMyRBg==
+length: 1182
+-->
