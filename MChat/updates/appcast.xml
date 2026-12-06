@@ -3,18 +3,18 @@
     <channel>
         <title>MChat</title>
         <item>
-            <title>1.1</title>
-            <pubDate>Sat, 05 Dec 2026 07:25:19 +0700</pubDate>
-            <link>https://maclifevn.github.io/MChat/</link>
+            <title>1.2</title>
+            <pubDate>Sun, 06 Dec 2026 15:05:42 +0700</pubDate>
+            <link>https://mchat.vn/</link>
             <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="4SjQcGGdq6kAUSnL/pyXn5+H1IxCeB6pUxXkOLPiU+rMLhwWqOwwgWx9xj3Ml17fAe/k4Qdb2eGnFF/aYwi8BQ==" sparkle:length="1831">https://maclifevn.github.io/MChat/updates/MChat-1.1.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/maclifevn/MChat-Releases/releases/download/v1.1/MChat-1.1.zip" length="8848335" type="application/octet-stream" sparkle:edSignature="C/rDeFTuKmLoz27g8s8V33ll89bMADMepVCtIk9aTogp1ASAP/7alOBwBEa3DOuScL/8gvcuHBtXTA7p4JY5BA=="/>
+            <sparkle:releaseNotesLink sparkle:edSignature="qe29NDkHBbXaHePU50SrSZqoXG/9vCmulRkaH59N2YsDFxEMtmG0wPf28M//0w7FLkZE19PhADTxxQhrmQ3KCQ==" sparkle:length="2368">https://maclifevn.github.io/MChat/updates/MChat-1.2.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/maclifevn/MChat-Releases/releases/download/v1.2/MChat-1.2.zip" length="8544327" type="application/octet-stream" sparkle:edSignature="n01fmw8HEUMfu2/lPNWwagyR/017u1gpvv7UfHL1N7KPRSiSgV2MrI5q+yboZvJILqPE+uT6liOKnrAN9O0MAw=="/>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aVVE/uzBZLEZs+oAntpr4YX5KBOBpnYpc6rPz9IfIqmOHquIjwkljW1kLqOw+oJ1kgX51iKhj6v9HxOKuMyRBg==
-length: 1182
+edSignature: pCc8NROSDEwsFyfNwulkk7UcXwOeA4sDqtr6j6zh71XRXGpgISKeS7KScljWJJVL/ioD25AIooDf+4KNm/y6Bw==
+length: 1165
 -->
