@@ -3,6 +3,17 @@
     <channel>
         <title>MChat</title>
         <item>
+            <title>1.2.20</title>
+            <pubDate>Fri, 18 Dec 2026 16:28:08 +0700</pubDate>
+            <link>https://mchat.vn/</link>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.2.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink sparkle:edSignature="JzDSSW7am6PHy7wDH6vVAAhoC3TBrxgppaRE5qjFgTxJU4z/A1XJv2jZccL/gCpDJKrr5Bca1z6jXGBs7OHtAg==" sparkle:length="2849">https://maclifevn.github.io/MChat/updates/MChat-1.2.20.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/maclifevn/MChat-Releases/releases/download/v1.2.20/MChat-1.2.20.zip" length="9410167" type="application/octet-stream" sparkle:edSignature="uPKZW3spdRgVFdspgYIkQfIbujGvf3ki9R/j/pj7RiP4W7JTfkb4pqds3a3uRp2thMgIufjvK89suRCjQ7uTBw=="/>
+        </item>
+        <item>
             <title>1.2.19</title>
             <pubDate>Wed, 16 Dec 2026 22:49:22 +0700</pubDate>
             <link>https://mchat.vn/</link>
@@ -46,19 +57,9 @@
             <sparkle:releaseNotesLink sparkle:edSignature="sobDbT6grUacWpMm14wQ/GqdV3QES5q8VmarPOQuN/5KaMpbgYoTKdC6jmYxP+atTEmgFP0TdIHbVwVwckGnBw==" sparkle:length="3296">https://maclifevn.github.io/MChat/updates/MChat-1.2.16.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/maclifevn/MChat-Releases/releases/download/v1.2.16/MChat-1.2.16.zip" length="9197059" type="application/octet-stream" sparkle:edSignature="iQNgQHHN8UPXV6/nH2yDyK0zg7oIF0EkMGimQJ2EOhp/4THeu/i/IxEInu2e+1Y7+sVXvz8Xs8OSDi8bFa5TAQ=="/>
         </item>
-        <item>
-            <title>1.2.15</title>
-            <pubDate>Thu, 10 Dec 2026 21:16:37 +0700</pubDate>
-            <link>https://mchat.vn/</link>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.2.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="1qDNBE5vVWd6tMdiPM+Lgjeh1cZflWp7bA+n5D7vEW+8+LxSxNpdtYo4hZCRK75pwM3RUax14AvVnNqkOir7BQ==" sparkle:length="1025">https://maclifevn.github.io/MChat/updates/MChat-1.2.15.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/maclifevn/MChat-Releases/releases/download/v1.2.15/MChat-1.2.15.zip" length="8854764" type="application/octet-stream" sparkle:edSignature="O60rKWa+MPjWRr7YZWG54zEPP6QhusvF3sr0uzjPCNVJjH+Zx4W1Xt9ek6KGXAceu89ZdJmuxvplcUoU+D2QDQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: tZMfwVPDFSAQC2eWhqo9CNK6e0deN+GEsOOVuB+FAmZlrKCi4hHZBpAAOhw4QcPW75mB7DFwqtwMzji1WaIMBw==
-length: 5059
+edSignature: /OYPXSEyiZ1pLbL2hOZr0jpxaDxW6qEORhq346wTQ0TlWIPZCw62luKsETUy9jl4Yv1JOVCj5HX+Fkan3iNZCw==
+length: 5140
 -->
