@@ -4,6 +4,30 @@
         <title>MDownloader</title>
         <sparkle:bundleIdentifier>com.maclife.mdownloader</sparkle:bundleIdentifier>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 22:07:57 +0700</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
+
+- Nút “Tải bằng MDownloader” trên trình duyệt: đang xem video, bấm một cái là link sang app. Có cho Safari, Chrome, Firefox và các trình duyệt khác. Bật trong Cài đặt, thẻ Dán link nhanh.
+- Phím tắt mở MDownloader từ bất kỳ app nào, tự điền luôn link bạn vừa copy. Chọn phím cũng ở thẻ đó.
+- Ẩn được icon trên Dock, chỉ để app trên menu bar.
+- Cửa sổ Cài đặt mới, chia thành bốn thẻ.
+- Đóng cửa sổ bằng ⌘W.
+
+## English
+
+- A “Download with MDownloader” button in your browser: one click while you watch a video sends its link to the app. For Safari, Chrome, Firefox and others. Turn it on in Settings, under Quick Paste.
+- A keyboard shortcut opens MDownloader from any app and fills in the link you just copied. Choose the keys in the same place.
+- Hide the icon in the Dock and keep the app only in the menu bar.
+- A new Settings window with four tabs.
+- Close a window with ⌘W.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.1.0/MDownloader-1.1.0.zip" length="47166549" type="application/octet-stream" sparkle:edSignature="EgGftINnSrTeh0b3AZ//amrIpIwFn49ay2PFsjc/7dJBuPx27fM3rAEn/qw35iCwjJ86NSE1q8FMbFNR4JFLCw=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Wed, 23 Dec 2026 20:36:45 +0700</pubDate>
             <sparkle:version>1</sparkle:version>
@@ -32,7 +56,8 @@ The first version of MDownloader, made for the Mac.
             <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.0.0/MDownloader-1.0.0.zip" length="46705160" type="application/octet-stream" sparkle:edSignature="XoG73uxTj5GAHBIFruTnHp5OHWMzCmjmCbbPn+PuVZ3Z/oULLlVFFeQQkw0CXI+vy31ROK5NgVa8kZcZ3XdyAw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: Rbq98AFmB8Wz6zwoqcW8pCv+0qeQhS3e4TxyI/qRVDwLpb+REGKleZfpCHxqsK5qVIVVBrc4JVCKn7K4m2JoCA==
-length: 1778
+</rss>
+<!-- sparkle-signatures:
+edSignature: fW55eU+XnhJBjHNg8RfnHuCV4hZ9OPXMmU49TpqlEWSAQLGFYw+B1q3PpkWFn4At7Tr08EWPodYmzAkGXw+VBg==
+length: 3486
 -->
