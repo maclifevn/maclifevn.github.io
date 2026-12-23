@@ -1,0 +1,31 @@
+:root{--brand:#0066ab;--ink:#0f172a;--muted:#5b6472;--bg:#f4f7fb;--card:#fff;--line:#e3e8ef}
+@media (prefers-color-scheme:dark){:root{--brand:#4db4ee;--ink:#eef2f7;--muted:#a3adbb;--bg:#0b1118;--card:#151d27;--line:#263140}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:light dark}
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1040px;margin:0 auto;padding:16px 20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:19px}
+main{max-width:1040px;margin:0 auto;padding:0 20px 48px}
+.hero{text-align:center;padding:32px 0 0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em;margin:16px 0;text-wrap:balance}
+.lead{max-width:640px;margin:0 auto;color:var(--muted);font-size:19px;text-wrap:pretty}
+.cta{display:inline-block;margin-top:28px;padding:14px 28px;border-radius:14px;background:#0066ab;color:#fff;font-weight:600}
+.cta:hover{text-decoration:none;background:#005a97}
+.note{color:var(--muted);font-size:15px;margin:12px 0 0}
+.shot{display:block;width:min(100%,760px);height:auto;margin:40px auto 0;border-radius:14px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(15,23,42,.16)}
+section{margin-top:56px}
+section h2{font-size:26px;letter-spacing:-.01em;margin:0 0 18px}
+.grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 32px}
+.grid h3{margin:0 0 4px;font-size:18px}
+.grid p{margin:0;color:var(--muted);font-size:16px}
+.steps{margin:0;padding-left:22px}
+.steps li{margin:6px 0}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--muted);max-width:760px}
+footer{max-width:1040px;margin:0 auto;padding:28px 20px 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer img{display:block;margin-bottom:10px}

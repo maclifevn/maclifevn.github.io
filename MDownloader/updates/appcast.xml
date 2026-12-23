@@ -1,0 +1,38 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MDownloader</title>
+        <sparkle:bundleIdentifier>com.maclife.mdownloader</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 23 Dec 2026 20:36:45 +0700</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
+
+Bản đầu tiên của MDownloader, viết riêng cho máy Mac.
+
+- Dán link, bấm Tải về, mở file. Không cần cài thêm gì.
+- Lưu video MP4 tới 4K, hoặc chỉ lấy âm thanh MP3, M4A.
+- Tải cả playlist, và nhiều video cùng lúc.
+- Thoát giữa chừng cũng không sao: mở lại là tải tiếp phần dở.
+- Có tiếng Việt và tiếng Anh, giao diện sáng và tối.
+
+## English
+
+The first version of MDownloader, made for the Mac.
+
+- Paste a link, click Download, open the file. Nothing else to install.
+- Save MP4 video up to 4K, or only the sound as MP3 or M4A.
+- Download whole playlists, and several videos at the same time.
+- Quit whenever you like: downloads continue where they left off.
+- In Vietnamese and English, light and dark.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.0.0/MDownloader-1.0.0.zip" length="46705160" type="application/octet-stream" sparkle:edSignature="XoG73uxTj5GAHBIFruTnHp5OHWMzCmjmCbbPn+PuVZ3Z/oULLlVFFeQQkw0CXI+vy31ROK5NgVa8kZcZ3XdyAw=="/>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: Rbq98AFmB8Wz6zwoqcW8pCv+0qeQhS3e4TxyI/qRVDwLpb+REGKleZfpCHxqsK5qVIVVBrc4JVCKn7K4m2JoCA==
+length: 1778
+-->
