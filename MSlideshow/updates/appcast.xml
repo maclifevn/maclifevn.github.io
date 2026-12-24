@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MSlideshow</title>
+        <sparkle:bundleIdentifier>com.maclife.mslideshow</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 07:18:57 +0700</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Bản đầu tiên của MSlideshow.
+
+- Ghép ảnh, video và nhạc thành slideshow, xuất ra MP4 tới 4K.
+- 100 chuyển cảnh, 40 style cho slide mở đầu, slide ảnh và slide kết thúc.
+- Đổi ảnh đúng nhịp nhạc, tự dò nhịp hoặc gõ tay.
+- Làm nhanh cả video từ một thư mục ảnh và một bài nhạc.
+- Thu lời dẫn, chiếu toàn màn hình, chữ và họa tiết tự kéo thả.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.0/MSlideshow-1.0.zip" length="7697966" type="application/octet-stream" sparkle:edSignature="HvpYuFCEChkgEAOWq6vQ7UJE5Ri+dhubEUkH9QWKYS7zWJDEtRm5ndcBQHyjwDjYURfyno9JqCu/4MV+m3HgAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 9uy01Y4nOAl7xNAvmxeupUIsMYtnPjvOjQQjk4c4wmEUjp7+iTAyLW+ti0xUAio7gjVs+D/jcuiWvHEG0gnbBQ==
+length: 1643
+-->
