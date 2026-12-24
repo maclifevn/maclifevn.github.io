@@ -4,6 +4,28 @@
         <title>MDownloader</title>
         <sparkle:bundleIdentifier>com.maclife.mdownloader</sparkle:bundleIdentifier>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Thu, 24 Dec 2026 07:19:19 +0700</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
+
+- Video tải về mở được trên máy Mac. Có trang, như Facebook, đôi khi chỉ có định dạng mà QuickTime và iPhone không mở được. App tự chuyển đổi giúp bạn; video dài cần thêm vài phút. Muốn giữ nguyên bản gốc thì tắt trong Cài đặt, thẻ Tải về.
+- Phụ đề tiếng Việt, tiếng Anh hoặc cả hai, nằm trong file video khi trang có phụ đề. Để hiện trong QuickTime, chọn Xem > Phụ đề (View > Subtitles).
+- File MP3 và M4A có ảnh bìa.
+- Báo lỗi rõ hơn khi video không còn hoặc cần đăng nhập.
+
+## English
+
+- Videos open on your Mac. Some sites, such as Facebook, at times only have formats that QuickTime and iPhone can’t open. The app now converts those for you; long videos take a few more minutes. To keep the originals, turn it off in Settings, under Downloads.
+- Vietnamese or English subtitles, or both, put into the video file when the site has them. To show them in QuickTime, choose View > Subtitles.
+- MP3 and M4A files come with cover art.
+- Clearer messages when a video is gone or needs a sign-in.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.2.0/MDownloader-1.2.0.zip" length="47614646" type="application/octet-stream" sparkle:edSignature="4LenwvUZEDWaRrSSIxaHf7y7y179ZBgRFZNuJhs7pFT2Gi+x0DG1KFcSJZfIT5NaIe0BJbUdDJpf1Bo/v2FnDw=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Wed, 23 Dec 2026 22:07:57 +0700</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -58,6 +80,6 @@ The first version of MDownloader, made for the Mac.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: fW55eU+XnhJBjHNg8RfnHuCV4hZ9OPXMmU49TpqlEWSAQLGFYw+B1q3PpkWFn4At7Tr08EWPodYmzAkGXw+VBg==
-length: 3486
+edSignature: WMBssjFcGXBhXAyiKBijh1UeFuFq9I/4wtmXff9t6UmnNtQoaxkcZ0kqDwW2sDm1NqF7+ZNBZ4nw+Icw+k5nCw==
+length: 5323
 -->
