@@ -1,9 +1,27 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>MSlideshow</title>
         <sparkle:bundleIdentifier>com.maclife.mslideshow</sparkle:bundleIdentifier>
+        <item>
+            <title>1.1</title>
+            <pubDate>Thu, 24 Dec 2026 20:47:09 +0700</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Thêm 20 style.
+
+- Nhóm mới “Sinh nhật” có 8 style: bánh kem, hộp quà, chùm bóng bay và nhiều mẫu khác.
+- Du lịch thêm 6 style, Sự kiện thêm 6 style. Cả năm nhóm dành cho slide ảnh đều có mẫu từ 1 đến 6 ảnh.
+- “Làm nhanh” với chủ đề Sinh nhật dùng nhóm style mới này.
+- Xuất video nhanh hơn và tốn ít bộ nhớ hơn, nhất là khi slideshow có cánh hoa hoặc bóng lá.
+- Dự án hoặc style có dùng mẫu mới thì máy nhận cũng cần bản 1.1. Dự án chỉ dùng mẫu cũ vẫn mở được bằng bản 1.0.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.1/MSlideshow-1.1.zip" length="7770234" type="application/octet-stream" sparkle:edSignature="s801UwNlTFTNTXC/1v3FweiI78F5itT3/7Mc1iMKtAD2lXUu8rdxPnJ2oq7tGxFtxy9a4Ai0S19/WnWib5xVDw=="/>
+        </item>
         <item>
             <title>1.0</title>
             <pubDate>Thu, 24 Dec 2026 07:18:57 +0700</pubDate>
@@ -18,10 +36,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Làm nhanh cả video từ một thư mục ảnh và một bài nhạc.
 - Thu lời dẫn, chiếu toàn màn hình, chữ và họa tiết tự kéo thả.
 ]]></description>
-            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.0/MSlideshow-1.0.zip" length="7697966" type="application/octet-stream" sparkle:edSignature="HvpYuFCEChkgEAOWq6vQ7UJE5Ri+dhubEUkH9QWKYS7zWJDEtRm5ndcBQHyjwDjYURfyno9JqCu/4MV+m3HgAA=="></enclosure>
+            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.0/MSlideshow-1.0.zip" length="7697966" type="application/octet-stream" sparkle:edSignature="HvpYuFCEChkgEAOWq6vQ7UJE5Ri+dhubEUkH9QWKYS7zWJDEtRm5ndcBQHyjwDjYURfyno9JqCu/4MV+m3HgAA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 9uy01Y4nOAl7xNAvmxeupUIsMYtnPjvOjQQjk4c4wmEUjp7+iTAyLW+ti0xUAio7gjVs+D/jcuiWvHEG0gnbBQ==
-length: 1643
+</rss>
+<!-- sparkle-signatures:
+edSignature: clhjzMEUv5sX6R+3NMGU/3F1IBHIQ4tYzAe6VXpSOXjzxoawP2w1MbwQadMGyXB/ARNx/OwiUycbVZNaOGtXAw==
+length: 2927
 -->
