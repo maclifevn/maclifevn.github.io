@@ -4,6 +4,24 @@
         <title>MDownloader</title>
         <sparkle:bundleIdentifier>com.maclife.mdownloader</sparkle:bundleIdentifier>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Thu, 24 Dec 2026 21:28:06 +0700</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
+
+- Báo rõ khi TikTok không cho tải video, thường gặp ở video gắn giỏ hàng. Trước đây app lưu một file chỉ có tiếng. Nếu chỉ cần tiếng, chọn Âm thanh rồi tải lại.
+- Link bài ảnh TikTok giờ báo là bài chỉ có ảnh, không còn báo trang chưa được hỗ trợ.
+
+## English
+
+- MDownloader now tells you when TikTok doesn’t hand out a video, which is common for videos with products for sale. Before, it saved a file with only the sound. If the sound is all you need, choose Audio and download again.
+- Links to TikTok picture posts now say that the post only has pictures, not that the site isn’t supported.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.2.1/MDownloader-1.2.1.zip" length="47617686" type="application/octet-stream" sparkle:edSignature="0tS+6hSw9bozswXRVgD+pYUOsAcjT2dJVo944riUMjI/4fmL/q5+iSdyR3/e3nG/r7mendhzxG+gis0oe9sIDQ=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Thu, 24 Dec 2026 07:19:19 +0700</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -80,6 +98,6 @@ The first version of MDownloader, made for the Mac.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: WMBssjFcGXBhXAyiKBijh1UeFuFq9I/4wtmXff9t6UmnNtQoaxkcZ0kqDwW2sDm1NqF7+ZNBZ4nw+Icw+k5nCw==
-length: 5323
+edSignature: k0Z/oUxK9+shP6y9YkTKlNh08AO/zILXpWnUpwrs/0x5u35gTf7fC9P5WosoBGzDEroHel8X90OwzVbs2FkuAg==
+length: 6708
 -->
