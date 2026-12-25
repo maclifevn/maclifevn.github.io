@@ -4,6 +4,26 @@
         <title>MDownloader</title>
         <sparkle:bundleIdentifier>com.maclife.mdownloader</sparkle:bundleIdentifier>
         <item>
+            <title>1.2.2</title>
+            <pubDate>Fri, 25 Dec 2026 10:02:57 +0700</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
+
+- Tải được video RedNote (Xiaohongshu) từ link rednote.com, xiaohongshu.com và link rút gọn xhslink.com.
+- Dán nguyên đoạn chữ mà app RedNote chia sẻ cũng được, MDownloader tự tìm link trong đó.
+- Bài RedNote chỉ có ảnh và link đã hết hạn được báo rõ.
+
+## English
+
+- MDownloader can now download RedNote (Xiaohongshu) videos from rednote.com and xiaohongshu.com links, and from short xhslink.com links.
+- You can paste the whole text that the RedNote app shares. MDownloader finds the link in it.
+- RedNote posts that only have pictures and links that have expired now say so.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.2.2/MDownloader-1.2.2.zip" length="47632014" type="application/octet-stream" sparkle:edSignature="0i+vkkqyeien481o92xRP0ltOSOnHcbaORKlgEygvXJqfBxotWA0immR8IIAG5lxm8A7n2yl8HmKc1RNxYafAQ=="/>
+        </item>
+        <item>
             <title>1.2.1</title>
             <pubDate>Thu, 24 Dec 2026 21:28:06 +0700</pubDate>
             <sparkle:version>6</sparkle:version>
@@ -98,6 +118,6 @@ The first version of MDownloader, made for the Mac.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: k0Z/oUxK9+shP6y9YkTKlNh08AO/zILXpWnUpwrs/0x5u35gTf7fC9P5WosoBGzDEroHel8X90OwzVbs2FkuAg==
-length: 6708
+edSignature: cLHaX2HjFgcBashoge7BK42uiVNzTGcZqo8iowuNe8QOwCwnNyCJtEq9jPpv1ojob5YtVNbX+an36xXaXQZADA==
+length: 8051
 -->
