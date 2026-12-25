@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MSlideshow</title>
         <sparkle:bundleIdentifier>com.maclife.mslideshow</sparkle:bundleIdentifier>
         <item>
+            <title>1.3</title>
+            <pubDate>Fri, 25 Dec 2026 08:42:02 +0700</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Có thêm tiếng Anh, xuất video nhanh hơn, dễ báo lỗi hơn.
+
+- Chọn tiếng Việt hoặc tiếng Anh trong Cài đặt. App đang dùng tiếng Việt thì cập nhật xong vẫn là tiếng Việt.
+- Xuất video HEVC nhanh hơn, rõ nhất ở 4K: khoảng 1,6 lần trên máy đã thử.
+- Trợ giúp › Báo lỗi: gom những gì cần để tìm lỗi vào một file. Bạn xem trước rồi tự gửi, app không tự gửi gì đi.
+- Sửa lỗi phần vừa thay đổi ngay trước khi thoát app có lúc không được lưu.
+- Dự án làm bằng bản 1.2 mở được bình thường.
+
+MSlideshow is now available in English. Choose your language in the Welcome window or in Settings.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.3/MSlideshow-1.3.zip" length="8263371" type="application/octet-stream" sparkle:edSignature="durq3oWkvreQXwa9qfipl+fkc7KOc2blD7436RAarMwA6i+bwJ/pzc7zeY9uObs89Z87NxUVQzHPZuT/OjJSAg=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Fri, 25 Dec 2026 05:57:06 +0700</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -58,6 +76,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Ei1cTt7FFZpUORTY5e2NMO0I8DNu0lhnCgYgUWkrsrft2LyKjt9+axYs6ck7khAnhm/buAafCExXTQwkqhaGCw==
-length: 4307
+edSignature: ugE76Gfgh5F0OIfwItctQr/wPnlaT2b9vtLlPfNXA3z3kRkBrIa7A6UH3khU8S7dwDZIjiAlmifUawnuSY39BA==
+length: 5716
 -->
