@@ -4,6 +4,24 @@
         <title>MDownloader</title>
         <sparkle:bundleIdentifier>com.maclife.mdownloader</sparkle:bundleIdentifier>
         <item>
+            <title>1.2.3</title>
+            <pubDate>Fri, 25 Dec 2026 10:42:44 +0700</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
+
+- Sửa lỗi reel Facebook tải về báo "Không chuyển đổi được" và không mở được trên máy Mac chip M1, M2 và Intel. Các reel này giờ được lưu ở dạng mở được ngay, thường là 720p. Reel nào đã bị lỗi thì dán lại link để tải lại.
+- Khi chip của máy không chuyển đổi được một video, app thử thêm cách khác trước khi báo lỗi.
+
+## English
+
+- Fixed Facebook reels that said "Couldn’t convert" and did not open on Macs with an M1, M2 or Intel chip. They are now saved in a form that opens right away, usually in 720p. If a reel failed before, paste its link again.
+- When your Mac’s chip cannot convert a video, the app now tries another way before it gives up.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.2.3/MDownloader-1.2.3.zip" length="47635040" type="application/octet-stream" sparkle:edSignature="k+IDZgC449B01f8TcO67xsyCk14or1XLkqUY1jFEHBO7pz7ggYVyxwHlMsk/GrzjHciXCntMPi4g+u3A+UGqCw=="/>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Fri, 25 Dec 2026 10:02:57 +0700</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -87,37 +105,9 @@
 ]]></description>
             <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.1.0/MDownloader-1.1.0.zip" length="47166549" type="application/octet-stream" sparkle:edSignature="EgGftINnSrTeh0b3AZ//amrIpIwFn49ay2PFsjc/7dJBuPx27fM3rAEn/qw35iCwjJ86NSE1q8FMbFNR4JFLCw=="/>
         </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 20:36:45 +0700</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Tiếng Việt
-
-Bản đầu tiên của MDownloader, viết riêng cho máy Mac.
-
-- Dán link, bấm Tải về, mở file. Không cần cài thêm gì.
-- Lưu video MP4 tới 4K, hoặc chỉ lấy âm thanh MP3, M4A.
-- Tải cả playlist, và nhiều video cùng lúc.
-- Thoát giữa chừng cũng không sao: mở lại là tải tiếp phần dở.
-- Có tiếng Việt và tiếng Anh, giao diện sáng và tối.
-
-## English
-
-The first version of MDownloader, made for the Mac.
-
-- Paste a link, click Download, open the file. Nothing else to install.
-- Save MP4 video up to 4K, or only the sound as MP3 or M4A.
-- Download whole playlists, and several videos at the same time.
-- Quit whenever you like: downloads continue where they left off.
-- In Vietnamese and English, light and dark.
-]]></description>
-            <enclosure url="https://github.com/maclifevn/MDownloader-Releases/releases/download/v1.0.0/MDownloader-1.0.0.zip" length="46705160" type="application/octet-stream" sparkle:edSignature="XoG73uxTj5GAHBIFruTnHp5OHWMzCmjmCbbPn+PuVZ3Z/oULLlVFFeQQkw0CXI+vy31ROK5NgVa8kZcZ3XdyAw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: cLHaX2HjFgcBashoge7BK42uiVNzTGcZqo8iowuNe8QOwCwnNyCJtEq9jPpv1ojob5YtVNbX+an36xXaXQZADA==
-length: 8051
+edSignature: W+zmSkOTPhjswgVpWRYD5ufHp3H5gvp6QsF6n564SE8HQRBv/pC8c4NgxStiFcz3F0O4ZKzMwnPQQvSuYgEZDw==
+length: 8020
 -->
