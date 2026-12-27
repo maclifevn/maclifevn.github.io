@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MSlideshow</title>
         <sparkle:bundleIdentifier>com.maclife.mslideshow</sparkle:bundleIdentifier>
         <item>
+            <title>1.4</title>
+            <pubDate>Sun, 27 Dec 2026 11:35:57 +0700</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Trộn chuyển cảnh ngẫu nhiên theo nhiều chủ đề cùng lúc.
+
+- Bảng trộn chuyển cảnh: bấm để chọn một hay nhiều chủ đề, hoặc chọn "Mọi chủ đề". Bấm lại để bỏ.
+- Làm nhanh cũng chọn được nhiều chủ đề. Style và chuyển cảnh lấy từ mọi chủ đề đã chọn, slide mở đầu và kết thúc theo chủ đề chọn trước.
+- Dự án làm bằng bản 1.3 mở được bình thường.
+
+You can now shuffle transitions with several themes at once, both in Quick Show and when editing.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.4/MSlideshow-1.4.zip" length="8297950" type="application/octet-stream" sparkle:edSignature="DPMGJFL9+hhNdbOLw9Trz+9eNw0+ciplgpluC4PywzDHyI2zqiL1jnAxh0KdaegRTSEIP7oBiVY9G3C3WmudCg=="/>
+        </item>
+        <item>
             <title>1.3</title>
             <pubDate>Fri, 25 Dec 2026 08:42:02 +0700</pubDate>
             <sparkle:version>21</sparkle:version>
@@ -76,6 +92,6 @@ MSlideshow is now available in English. Choose your language in the Welcome wind
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ugE76Gfgh5F0OIfwItctQr/wPnlaT2b9vtLlPfNXA3z3kRkBrIa7A6UH3khU8S7dwDZIjiAlmifUawnuSY39BA==
-length: 5716
+edSignature: jMDSTw+TzJ7t3noOhKGXbSTii/weF9mJEGmvx9KDhV2zTbdVLV71QjBew7scEP9oGq3KJvtmHNbtJQOx+59nAg==
+length: 6974
 -->
