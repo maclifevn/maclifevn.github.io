@@ -7,6 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MSlideshow</title>
         <sparkle:bundleIdentifier>com.maclife.mslideshow</sparkle:bundleIdentifier>
         <item>
+            <title>1.5</title>
+            <pubDate>Wed, 30 Dec 2026 11:50:46 +0700</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Kho style lớn: 241 mẫu, 12 chủ đề, 15 bộ phông chữ tiếng Việt và 12 bài nhạc đi kèm.
+
+- Thêm 181 style vẽ mới: hiện đại, tạp chí, điện ảnh, hoài cổ, năng động, kỷ yếu, Tết, tưởng nhớ, và nhiều mẫu hơn cho cưới, gia đình, sinh nhật, du lịch, sự kiện.
+- Thêm 6 chủ đề cho Làm nhanh và trộn chuyển cảnh: Hiện đại, Điện ảnh, Kỷ yếu, Tết, Năng động, Tưởng nhớ.
+- 15 bộ phông đẹp đủ dấu tiếng Việt có sẵn trong app, dùng được cho mọi dòng chữ.
+- 12 bài nhạc có sẵn, nghe thử rồi thêm thẳng vào dự án. Giấy phép CC0, dùng được cả trong video làm cho khách.
+- Đổi qua lại giữa các style giữ nguyên tên đã gõ và màu ảnh đã chỉnh.
+- Trước khi xuất, app nhắc nếu còn tên hay câu chữ mẫu chưa sửa.
+- Dự án làm bằng bản 1.4 mở được bình thường. Dự án dùng style hay phông mới cần bản 1.5.
+
+A much larger style library: 241 styles, 12 themes, 15 bundled font families with full Vietnamese support, and 12 built-in songs.
+]]></description>
+            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.5/MSlideshow-1.5.zip" length="49513288" type="application/octet-stream" sparkle:edSignature="zBN9q6FZfkIJUIGGPPIkEmaoU7HqjOVD7TK1Vd4RDFUHxoTqByoewV79Xk0PJCgxV035aSHRP6o/QMaHQStxDw=="/>
+        </item>
+        <item>
             <title>1.4</title>
             <pubDate>Sun, 27 Dec 2026 11:35:57 +0700</pubDate>
             <sparkle:version>22</sparkle:version>
@@ -73,25 +93,9 @@ MSlideshow is now available in English. Choose your language in the Welcome wind
 ]]></description>
             <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.1/MSlideshow-1.1.zip" length="7770234" type="application/octet-stream" sparkle:edSignature="s801UwNlTFTNTXC/1v3FweiI78F5itT3/7Mc1iMKtAD2lXUu8rdxPnJ2oq7tGxFtxy9a4Ai0S19/WnWib5xVDw=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 24 Dec 2026 07:18:57 +0700</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Bản đầu tiên của MSlideshow.
-
-- Ghép ảnh, video và nhạc thành slideshow, xuất ra MP4 tới 4K.
-- 100 chuyển cảnh, 40 style cho slide mở đầu, slide ảnh và slide kết thúc.
-- Đổi ảnh đúng nhịp nhạc, tự dò nhịp hoặc gõ tay.
-- Làm nhanh cả video từ một thư mục ảnh và một bài nhạc.
-- Thu lời dẫn, chiếu toàn màn hình, chữ và họa tiết tự kéo thả.
-]]></description>
-            <enclosure url="https://github.com/maclifevn/MSlideshow-Releases/releases/download/v1.0/MSlideshow-1.0.zip" length="7697966" type="application/octet-stream" sparkle:edSignature="HvpYuFCEChkgEAOWq6vQ7UJE5Ri+dhubEUkH9QWKYS7zWJDEtRm5ndcBQHyjwDjYURfyno9JqCu/4MV+m3HgAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jMDSTw+TzJ7t3noOhKGXbSTii/weF9mJEGmvx9KDhV2zTbdVLV71QjBew7scEP9oGq3KJvtmHNbtJQOx+59nAg==
-length: 6974
+edSignature: QIwCKQFi3IRAcaBwmd3of6MkN5opyO+4I71fA/HpWfglIk92D2h/4dxzeiLKjwAo2QHmUDCwnHds3liAn9wuCw==
+length: 7697
 -->
